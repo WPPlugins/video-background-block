@@ -1,20 +1,20 @@
-=== Video Background Block - Use video as background in section. ===
+=== Video Background Block - Use video as background in the section. ===
 Contributors: abuhayat, charlescormier
-Donate link: https://gum.co/wpdonate/
-Tags: block, video, video background, background, background video, gutenberg block
-Requires at least: 5.0+
-Tested up to: 6.0.1
-Stable tag: 1.0.1
+Donate link: https://www.buymeacoffee.com/abuhayat
+Tags: block, video, video background, background, background video, Gutenberg block
+Requires at least: 5.3+
+Tested up to: 6.2.2
+Stable tag: 1.0.2
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
 
-Use video as background in section.
+Use video as background in the section.
 
 == Description ==
 
-Use video as background in section.
+Use video as background in the section.
 
 
 **[Demos](https://bblockswp.com/demo/video-background/)**
@@ -25,9 +25,9 @@ Use video as background in section.
 
 
 = How to use =
-- Install the Video Background Block plugin
-- Add the Video Background block from the block category called "Widgets" in Gutenberg editor.
-- You can change block settings from the right side settings sidebar.
+- First, Install the Video Background Block plugin
+- Add the Video Background block from the block category called "Widgets" in the Gutenberg editor.
+- You can change block settings from the right-side settings sidebar.
 - Enjoy!
 
 * For installation help click on Installation Tab
@@ -44,15 +44,15 @@ Use video as background in section.
 
 = ⭐ Check out our other WordPress Plugins- =
 
-🔥 **[Html5 Audio Player](https://audioplayerwp.com/)** – Best audio player plugin for WordPress.
+🔥 **[Html5 Audio Player](https://bplugins.com/products/html5-audio-player)** – Best audio player plugin for WordPress.
 
-🔥 **[Html5 Video Player](https://wpvideoplayer.com/)** – Best video player plugin for WordPress.
+🔥 **[Html5 Video Player](https://bplugins.com/products/html5-video-player)** – Best video player plugin for WordPress.
 
-🔥 **[PDF Poster](http://pdfposter.com/)** – A fully-featured PDF Viewer Plugin for WordPress.
+🔥 **[PDF Poster](https://bplugins.com/products/pdf-poster)** – A fully-featured PDF Viewer Plugin for WordPress.
 
-🔥 **[StreamCast](https://wordpress.org/plugins/streamcast)** – A fully-featured Radio Player Plugin for WordPress.
+🔥 **[StreamCast](https://bplugins.com/products/streamcast-radio-player)** – A fully-featured Radio Player Plugin for WordPress.
 
-🔥 **[3D Viewer](https://3d-viewer.bplugins.com/)** – Display interactive 3D models on the webs.
+🔥 **[3D Viewer](https://bplugins.com/products/3d-viewer)** – Display interactive 3D models on the webs.
 
 
 == Installation ==
@@ -75,9 +75,9 @@ Use video as background in section.
 
 == Frequently Asked Questions ==
 
-= Is Video Background block free? =
+= Is the Video Background block free? =
 
-Yes, Video Background block is a free Gutenberg block plugin.
+Yes, the Video Background block is a free Gutenberg block plugin.
 
 = Does it work with any WordPress theme? =
 
@@ -104,6 +104,10 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.0.2 =
+* Fallback Image
+* Not load scripts if block is not used
+
 = 1.0.1 =
 * Add translate feature
 
@@ -112,6 +116,10 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Upgrade Notice ==
+
+= 1.0.2 =
+* Fallback Image
+* Not load scripts if block is not used
 
 = 1.0.1 =
 * Add translate feature

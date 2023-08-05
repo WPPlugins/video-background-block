@@ -28,6 +28,15 @@
 				"title": ""
 			}
 		},
+		"poster": {
+			"type": "object",
+			"default": {
+				"id": null,
+				"url": "",
+				"alt": "",
+				"title": ""
+			}
+		},
 		"verticalAlign": {
 			"type": "string",
 			"default": "center"
@@ -65,6 +74,5 @@
 			"sourceType": "link"
 		}
 	},
-	"editorScript": "file:dist/editor.js",
-	"script": "file:dist/script.js"
+	"editorScript": "file:dist/editor.js"
 }
