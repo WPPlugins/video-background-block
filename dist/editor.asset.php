@@ -1,5 +1,5 @@
 <?php
 return [
-	'dependencies' => [ 'wp-blob', 'wp-block-editor', 'wp-blocks', 'wp-components', 'wp-compose', 'wp-data', 'wp-element', 'wp-html-entities', 'wp-i18n', 'wp-rich-text' ],
-	'version' => VBB_PLUGIN_VERSION
+	'dependencies' => [ 'wp-blob', 'wp-block-editor', 'wp-blocks', 'wp-components', 'wp-data', 'wp-element', 'wp-i18n' ],
+	'version' => VBB_VERSION
 ];

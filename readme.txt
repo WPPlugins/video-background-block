@@ -1,10 +1,10 @@
 === Video Background Block - Use video as background in the section. ===
-Contributors: abuhayat, charlescormier
+Contributors: bplugins, abuhayat, charlescormier
 Donate link: https://www.buymeacoffee.com/abuhayat
-Tags: block, video, video background, background, background video, Gutenberg block
-Requires at least: 5.3+
-Tested up to: 6.2.2
-Stable tag: 1.0.2
+Tags: block, video background, background, background video, Gutenberg block
+Requires at least: 6.2+
+Tested up to: 6.7.2
+Stable tag: 1.0.3
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -17,11 +17,15 @@ Use video as background in the section.
 Use video as background in the section.
 
 
-**[Demos](https://bblockswp.com/demo/video-background/)**
+**[Demos](https://bblockswp.com/demo/video-background)**
 
 
 = Features =
-- **Fully Customizable**: All the options you need to arrange the showcase to your liking are available here.
+- **Background Video**: Use the video as a background.
+- **Fallback**: Use fallback image.
+- **Overlay**: Add overlay color to the video.
+- **Height**: Set the height of the section.
+- **Padding**: Set the padding of the section.
 
 
 = How to use =
@@ -34,15 +38,15 @@ Use video as background in the section.
 
 
 = Feedback =
-- Liked that plugin? Hate it? Want a new feature? [Send me some feedback](mailto:support@bplugins.com 'Send feedback')
+- Did you like this plugin? Dislike it? Do you have a feature request? [Please share your feedback with us](mailto:support@bplugins.com 'Send feedback')
 
 
-= ⭐ Check out the Parent Plugin of this plugin- =
+### ⭐ Check out the Parent Plugin of this plugin-
 
-🔥 **[b Blocks](https://bblockswp.com/)** – Best gutenberg blocks collections for WordPress.
+🔥 **[B Blocks](https://bblockswp.com)** – Best gutenberg blocks collections for WordPress.
 
 
-= ⭐ Check out our other WordPress Plugins- =
+### ⭐ Check out our other WordPress Plugins-
 
 🔥 **[Html5 Audio Player](https://bplugins.com/products/html5-audio-player)** – Best audio player plugin for WordPress.
 
@@ -50,9 +54,11 @@ Use video as background in the section.
 
 🔥 **[PDF Poster](https://bplugins.com/products/pdf-poster)** – A fully-featured PDF Viewer Plugin for WordPress.
 
-🔥 **[StreamCast](https://bplugins.com/products/streamcast-radio-player)** – A fully-featured Radio Player Plugin for WordPress.
+🔥 **[Document Embedder](https://bplugins.com/products/document-embedder)** – Best WordPress Document Embedder Plugin.
 
 🔥 **[3D Viewer](https://bplugins.com/products/3d-viewer)** – Display interactive 3D models on the webs.
+
+🔥 **[Advanced Post Block](https://bplugins.com/products/advanced-post-block)** – Best Post Display Plugin for WordPress.
 
 
 == Installation ==
@@ -104,25 +110,15 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
-= 1.0.2 =
-* Fallback Image
-* Not load scripts if block is not used
-
-= 1.0.1 =
-* Add translate feature
-
-= 1.0.0 =
-* Initial Release
-
-
-== Upgrade Notice ==
+= 1.0.3 =
+* Fix not playing the video on mobile
 
 = 1.0.2 =
 * Fallback Image
 * Not load scripts if block is not used
 
 = 1.0.1 =
-* Add translate feature
+* Add translate feature.
 
 = 1.0.0 =
-* Initial Release
+* Initial Release.

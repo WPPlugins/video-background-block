@@ -74,5 +74,5 @@
 			"sourceType": "link"
 		}
 	},
-	"editorScript": "file:dist/editor.js"
+	"editorScript": "file:../dist/editor.js"
 }
