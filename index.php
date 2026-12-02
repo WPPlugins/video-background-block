@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Video Background Block
  * Description: Use video as background in section.
- * Version: 3.0.0
+ * Version: 3.0.1
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Author: bPlugins
@@ -45,7 +45,7 @@ if ( function_exists( 'bvbb_fs' ) ) {
 			'plugins.local' === $_SERVER['HTTP_HOST']
 		)
 			? time()
-			: '3.0.0'
+			: '3.0.1'
 	);
 
 	define( 'VBB_DIR_URL', plugin_dir_url( __FILE__ ) );
@@ -104,6 +104,7 @@ if ( function_exists( 'bvbb_fs' ) ) {
 	require_once VBB_DIR_PATH . 'includes/Templates/Templates.php';
 	require_once VBB_DIR_PATH . 'includes/adminMenu.php';
 	require_once VBB_DIR_PATH . 'includes/class-vbb-promo-banner.php';
+	require_once VBB_DIR_PATH . 'includes/admin/Deal.php';
 
 
 	if ( ! class_exists( 'VBBPlugin' ) ) {
@@ -176,18 +177,27 @@ if ( function_exists( 'bvbb_fs' ) ) {
 
 		function pluginActionLinks( $links, $file ) {
 			if( plugin_basename( __FILE__ ) === $file ) {
-				$goProLink = 'https://bplugins.com/products/video-background-block/pricing/?utm_source=admin&utm_medium=plugins&utm_campaign=bfcm2026';
+				if ( \VBB\Admin\Deal::isActive() ) {
+					$links['bfcm-deal'] = sprintf(
+						'<a href="%s" style="%s">%s</a>',
+						esc_url( \VBB\Admin\Deal::url() ),
+						'color: #dc2626; font-weight: 700;',
+						sprintf(
+							/* translators: %s: The discount, e.g. "45%" or "up to 60%". */
+							__( 'Get Pro Now and Save %s in this BFCM!', 'video-background' ),
+							\VBB\Admin\Deal::offText()
+						)
+					);
+				} else {
+					$goProLink = 'https://bplugins.com/products/video-background-block/pricing/?utm_source=admin&utm_medium=plugins&utm_campaign=bfcm2026';
 
-				$linkText = ( current_time( 'Y-m-d' ) > '2026-12-05' )
-					? __( 'Upgrade to Pro', 'video-background' )
-					: __( 'Upgrade to Pro & Save Up to 45% This Black Friday!', 'video-background' );
-
-				$links['help-and-demos'] = sprintf(
-					'<a href="%s" target="_blank" rel="noopener noreferrer" style="%s">%s</a>',
-					esc_url( $goProLink ),
-					'color:#d63638;font-weight:bold;',
-					$linkText
-				);
+					$links['help-and-demos'] = sprintf(
+						'<a href="%s" target="_blank" rel="noopener noreferrer" style="%s">%s</a>',
+						esc_url( $goProLink ),
+						'color:#d63638;font-weight:bold;',
+						__( 'Upgrade to Pro', 'video-background' )
+					);
+				}
 			}
  
 			return $links;

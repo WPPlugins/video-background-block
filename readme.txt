@@ -4,12 +4,12 @@ Donate link: https://gum.co/wpdonate/
 Tags: video background, background video, video, block, gutenberg
 Requires at least: 6.5
 Tested up to: 7.1
-Stable tag: 3.0.0
+Stable tag: 3.0.1
 Requires PHP: 7.4
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-Add self-hosted, YouTube, or Vimeo video backgrounds with customizable overlays and responsive controls .
+Add self-hosted, YouTube, or Vimeo video backgrounds with customizable overlays and responsive controls.
 
 === Description ===
 
@@ -236,6 +236,9 @@ Visit our [support forum](https://wordpress.org/support/plugin/video-background-
 74. Luxury Wedding Planning
 
 == Changelog ==
+
+= 3.0.1 - 02 December 2026 =
+* New: Added a Black Friday deal page with live sale prices; the promotional banner and plugin action link now open it.
 
 = 3.0.0 - 19 November 2026 =
 * New: Template Library – import ready-made video background sections from the editor header (Free & Pro templates).
